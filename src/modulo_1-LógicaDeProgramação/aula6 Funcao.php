@@ -8,13 +8,8 @@
         echo "Olá seja Bem vindo <br>";
     }
 
-    saudacao()
-
-    function saudacaoComNome($nome){
-        echo "Olá $nome Seja Muito Bem vindo"
-    }
-
-    saudacaoComNome("Danilo")
+    saudacao();
+    saudacaoComNome("Danilo");
 
 
     function saudacaoComNome($nome = "Visitante"){
@@ -23,7 +18,7 @@
 
     saudacaoComNome("Danilo");
     saudacaoComNome("Pérola");
-    saudacaoComNome()
+    saudacaoComNome();
 
     function soma($a, $b){
         return $a + $b;
@@ -31,7 +26,7 @@
 
     $resultado = soma(35, 30);
 
-    echo "O resultado da soma é $resultado"
+    echo "O resultado da soma é $resultado";
 
 
     function calcularDesconto($preco, $desconto){
@@ -44,7 +39,7 @@
 
     $precoFinal = calcularDesconto($valorProduto, $porcentagemDesconto);
 
-    echo "O produto custa $valorProduto seu desconto é de $porcentagemDesconto porcento de deconto então o preço final é vai ser de $precoFinal"
+    echo "O produto custa $valorProduto seu desconto é de $porcentagemDesconto porcento de deconto então o preço final é vai ser de $precoFinal";
 
     $texto = "  Olá, Danilo!  ";
 

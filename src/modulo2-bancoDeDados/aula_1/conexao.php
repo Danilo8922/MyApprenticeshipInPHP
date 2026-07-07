@@ -11,9 +11,13 @@ try {
         $password
     );
     $pdo->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION);
-    echo "Banco Conectado com Sucesso";
+    echo "<script>
+        console.log('Banco Conectado com Sucesso')
+    </script>";
 }   catch (PDOException $e) {
-    echo "Erro na conexão: " . $e->getMessage();
+    echo "<script>
+        console.log('Erro ao se conectar')
+    </script>" . $e->getMessage();
 }
 
 
